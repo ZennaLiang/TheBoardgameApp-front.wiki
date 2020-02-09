@@ -6,6 +6,7 @@ https://github.com/ZennaLiang/TheBoardgameApp-front.git`
 1. Go into TheBoardgameApp-front `cd TheBoardgameApp-front`
    + Should be in _~/TheBoardgameApp-API/TheBoardgameApp-front_ now 
 1. Install npm packages `npm i`
+1. Install express compression `npm install express compression`
 1. Add missing .env file `sudo touch .env`
 1. Edit .env file `sudo vim .env`
    1. Copy and paste from project .env to this file 
@@ -43,6 +44,6 @@ https://github.com/ZennaLiang/TheBoardgameApp-front.git`
    1. Type `:wq` then `Enter` to save and quit
    1. Test if the file works `sudo nginx -t`
    1. Restart to apply changes `sudo systemctl restart nginx`
-   1. Go back to root _fsadmin@BgAppDroplet:~$_ with `cd`
-   1. Build npm app `npm run build`
-   1. Start server `pm2 start npm -- start`
+1. Go back to root _fsadmin@BgAppDroplet:~$_ with `cd`
+1. Build npm app `npm run build`
+1. Start server `pm2 start npm -- start`
