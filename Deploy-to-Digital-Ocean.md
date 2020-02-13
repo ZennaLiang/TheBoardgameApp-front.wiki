@@ -47,3 +47,4 @@ https://github.com/ZennaLiang/TheBoardgameApp-front.git`
 1. Go back to root _fsadmin@BgAppDroplet:~$_ with `cd`
 1. Build npm app `npm run build`
 1. Start server `pm2 start npm -- start`
+1. Restart server.js `pm2 restart server.js`
