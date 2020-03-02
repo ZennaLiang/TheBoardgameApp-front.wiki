@@ -48,3 +48,12 @@ https://github.com/ZennaLiang/TheBoardgameApp-front.git`
 1. Build npm app `npm run build`
 1. Start server `pm2 start npm -- start`
 1. Restart server.js `pm2 restart server.js`
+
+## Update App From Github to Digital Ocean
+1. Login as fsadmin `ssh fsadmin@000.00.00.00`
+1. Go into TheBoardgameApp-front `cd TheBoardgameApp-front`
+1. Pull the updated file from github `git pull`
+1. Download npm packages `npm i`
+1. Build npm app `npm run build`
+1. Start server `pm2 start npm -- start`
+1. Restart server.js `pm2 restart server.js`
