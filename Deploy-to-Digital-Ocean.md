@@ -58,4 +58,5 @@ https://github.com/ZennaLiang/TheBoardgameApp-front.git`
 1. Start server `pm2 start npm -- start`
 1. Restart server.js `pm2 restart server.js`
 
-[Tutorial](https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-18-04)
+Too Much RAM Usage?
+[Swap File Tutorial](https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-18-04)
